@@ -14,6 +14,7 @@ Open Source Intelligence gathering for CTF challenges.
 - [Sherlock](https://github.com/sherlock-project/sherlock) - Hunt usernames across social networks
 - [WhatsMyName](https://whatsmyname.app/) - Username enumeration
 - [Namechk](https://namechk.com/) - Check username availability
+- [UserSearch](https://usersearch.com/) - Browser-based username research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 
 ```bash
 # Sherlock usage
